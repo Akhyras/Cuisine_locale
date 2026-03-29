@@ -13,7 +13,7 @@
   "license": "ISC",
   "description": "",
   "devDependencies": {
-    "@symfony/webpack-encore": "^5.0.1"
+    "@symfony/webpack-encore": "^6.0.0"
   },
   "dependencies": {
     "leaflet": "^1.9.4"
